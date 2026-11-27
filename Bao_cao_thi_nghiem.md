@@ -1,9 +1,8 @@
 # BÁO CÁO THỰC NGHIỆM: TÌM GIÁ TRỊ CUTOFF TỐI ƯU CHO THUẬT TOÁN MERGESORT TRÊN CẤU HÌNH MÁY CÁ NHÂN
 
 **Học phần:** Cấu trúc dữ liệu và Giải thuật  
-**Chủ đề:** Thực nghiệm khảo sát ngưỡng `CUTOFF` chuyển sang Insertion Sort trong Mergesort (tham chiếu Slide 229, 230, 238 & Chủ đề 1.3 – Phân tích thuật toán)  
-**Người thực hiện:** Sinh viên thực hiện (xưng *em* trong báo cáo, có sự hỗ trợ của trợ lý AI trong việc sinh dữ liệu kiểm thử, trực quan hóa biểu đồ và tổng hợp bảng xếp hạng)  
-**Thời gian thực hiện:** Tháng 11/2026  
+**Chủ đề:** Thực nghiệm khảo sát ngưỡng `CUTOFF` chuyển sang Insertion Sort trong Mergesort  
+**Người thực hiện:** Nguyễn Trung Du — MSV: 25020062  
 
 ---
 
