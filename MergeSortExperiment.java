@@ -10,26 +10,6 @@ import java.util.Collections;
 import java.util.List;
 import java.util.stream.IntStream;
 
-/**
- * MergeSortExperiment.java
- * 
- * Chương trình thực nghiệm đo đạc CUTOFF cho Mergesort đọc trực tiếp dữ liệu từ file test.
- * Tuân thủ quy tắc kiểm soát sai số đo lường thích ứng (Adaptive Repetitions):
- * 
- * 1. Mảng nhỏ (N = 100 .. 1,000):
- *    - Chạy cực nhanh (< 1ms). Lặp lại 2,000 lần, tính tổng thời gian rồi chia trung bình
- *      để loại trừ triệt để sai số độ phân giải đồng hồ (timer resolution) và nhiễu OS.
- * 
- * 2. Mảng trung bình (N = 10,000 .. 50,000):
- *    - Chạy từ 5ms đến 50ms. Lặp lại 30 lượt để đảm bảo kích thước mẫu thống kê chuẩn.
- * 
- * 3. Mảng lớn & cực lớn (N >= 100,000):
- *    - Chạy chậm (> 100ms - hàng giây). Lặp lại 5 - 10 lượt để tránh lãng phí tài nguyên
- *      vì độ nhiễu mili-giây lúc này không đáng kể.
- * 
- * Dữ liệu được đọc từ thư mục: test_data/<phân_bố>/<tên_file>.txt
- * Mỗi cấu hình đo trên 10 file test độc lập để tính Mean, Median, StdDev.
- */
 public class MergeSortExperiment {
 
     
